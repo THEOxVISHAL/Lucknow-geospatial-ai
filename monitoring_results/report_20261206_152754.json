@@ -1,0 +1,33 @@
+{
+  "timestamp": "20261206_152754",
+  "acquisition_date": "20261203",
+  "cloud_cover_percent": 0.0,
+  "area_km2": 419.4,
+  "class_distribution": {
+    "Dense Forest": {
+      "pixels": 631054,
+      "percent": 15.05
+    },
+    "Urban": {
+      "pixels": 2891328,
+      "percent": 68.93
+    },
+    "Open Forest": {
+      "pixels": 17734,
+      "percent": 0.42
+    },
+    "Agriculture": {
+      "pixels": 513612,
+      "percent": 12.25
+    },
+    "Water": {
+      "pixels": 81500,
+      "percent": 1.94
+    },
+    "Bare/Fallow": {
+      "pixels": 59076,
+      "percent": 1.41
+    }
+  },
+  "alerts": []
+}
