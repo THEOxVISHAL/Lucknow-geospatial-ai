@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-16T02:07:01.599071",
-    "timestamp": "20261216_020522",
+    "generated_at": "2026-12-16T16:56:05.945339",
+    "timestamp": "20261216_165459",
     "current_raster": "pred_lucknow_20261215.tif",
     "baseline_raster": "lucknow_labels.tif",
     "total_sites_detected": 80,
