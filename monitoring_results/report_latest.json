@@ -1,5 +1,5 @@
 {
-  "timestamp": "20261216_165459",
+  "timestamp": "20261217_124139",
   "acquisition_date": "20261215",
   "cloud_cover_percent": 0.0,
   "area_km2": 419.4,
@@ -36,8 +36,8 @@
     "total_violation_area_sqm": 314700,
     "top_alerts": [
       {
-        "site_id": "LKO-ENC-20261216-498",
-        "detected_date": "20261216",
+        "site_id": "LKO-ENC-20261217-498",
+        "detected_date": "20261217",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -50,8 +50,8 @@
         "maps_url": "https://www.google.com/maps?q=26.81438,81.01275"
       },
       {
-        "site_id": "LKO-ENC-20261216-216",
-        "detected_date": "20261216",
+        "site_id": "LKO-ENC-20261217-216",
+        "detected_date": "20261217",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -64,8 +64,8 @@
         "maps_url": "https://www.google.com/maps?q=26.90505,81.00942"
       },
       {
-        "site_id": "LKO-ENC-20261216-493",
-        "detected_date": "20261216",
+        "site_id": "LKO-ENC-20261217-493",
+        "detected_date": "20261217",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -78,8 +78,8 @@
         "maps_url": "https://www.google.com/maps?q=26.81561,81.01545"
       },
       {
-        "site_id": "LKO-ENC-20261216-109",
-        "detected_date": "20261216",
+        "site_id": "LKO-ENC-20261217-109",
+        "detected_date": "20261217",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -92,8 +92,8 @@
         "maps_url": "https://www.google.com/maps?q=26.92912,81.01830"
       },
       {
-        "site_id": "LKO-ENC-20261216-205",
-        "detected_date": "20261216",
+        "site_id": "LKO-ENC-20261217-205",
+        "detected_date": "20261217",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -106,8 +106,8 @@
         "maps_url": "https://www.google.com/maps?q=26.90778,81.00921"
       },
       {
-        "site_id": "LKO-ENC-20261216-233",
-        "detected_date": "20261216",
+        "site_id": "LKO-ENC-20261217-233",
+        "detected_date": "20261217",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -120,8 +120,8 @@
         "maps_url": "https://www.google.com/maps?q=26.90138,81.00920"
       },
       {
-        "site_id": "LKO-ENC-20261216-488",
-        "detected_date": "20261216",
+        "site_id": "LKO-ENC-20261217-488",
+        "detected_date": "20261217",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -134,8 +134,8 @@
         "maps_url": "https://www.google.com/maps?q=26.81753,81.01193"
       },
       {
-        "site_id": "LKO-ENC-20261216-315",
-        "detected_date": "20261216",
+        "site_id": "LKO-ENC-20261217-315",
+        "detected_date": "20261217",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -148,8 +148,8 @@
         "maps_url": "https://www.google.com/maps?q=26.88474,80.90307"
       },
       {
-        "site_id": "LKO-ENC-20261216-119",
-        "detected_date": "20261216",
+        "site_id": "LKO-ENC-20261217-119",
+        "detected_date": "20261217",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -162,8 +162,8 @@
         "maps_url": "https://www.google.com/maps?q=26.92638,81.01423"
       },
       {
-        "site_id": "LKO-ENC-20261216-255",
-        "detected_date": "20261216",
+        "site_id": "LKO-ENC-20261217-255",
+        "detected_date": "20261217",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
