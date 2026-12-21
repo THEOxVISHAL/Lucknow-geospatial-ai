@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-20T11:53:05.643848",
-    "timestamp": "20261220_115128",
+    "generated_at": "2026-12-21T14:43:28.469862",
+    "timestamp": "20261221_144123",
     "current_raster": "pred_lucknow_20261218.tif",
     "baseline_raster": "lucknow_labels.tif",
     "total_sites_detected": 98,
@@ -13,8 +13,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-032",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-032",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -89,8 +89,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-052",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-052",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -133,8 +133,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-058",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-058",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -345,8 +345,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-060",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-060",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -1035,8 +1035,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-076",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-076",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -1247,8 +1247,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-078",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-078",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -1315,8 +1315,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-092",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-092",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -1487,8 +1487,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-093",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-093",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -1595,8 +1595,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-096",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-096",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -1751,8 +1751,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-097",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-097",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -1875,8 +1875,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-100",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-100",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -1935,8 +1935,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-102",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-102",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -1987,8 +1987,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-104",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-104",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -2055,8 +2055,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-106",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-106",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -2099,8 +2099,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-107",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-107",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -2143,8 +2143,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-108",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-108",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -2203,8 +2203,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-109",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-109",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -2247,8 +2247,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-110",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-110",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -2315,8 +2315,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-116",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-116",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -2383,8 +2383,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-120",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-120",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -2459,8 +2459,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-127",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-127",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -2631,8 +2631,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-129",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-129",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -2675,8 +2675,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-137",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-137",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -2767,8 +2767,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-139",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-139",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -2811,8 +2811,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-148",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-148",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -2903,8 +2903,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-156",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-156",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -2947,8 +2947,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-159",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-159",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -2991,8 +2991,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-161",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-161",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -3059,8 +3059,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-162",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-162",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -3135,8 +3135,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-167",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-167",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -3195,8 +3195,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-176",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-176",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -3271,8 +3271,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-178",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-178",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -3331,8 +3331,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-183",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-183",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -3391,8 +3391,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-188",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-188",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -3435,8 +3435,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-194",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-194",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -3535,8 +3535,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-198",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-198",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -3595,8 +3595,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-204",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-204",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -3639,8 +3639,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-205",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-205",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -3723,8 +3723,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-213",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-213",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -3767,8 +3767,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-217",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-217",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -3827,8 +3827,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-219",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-219",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -3887,8 +3887,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-234",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-234",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -3931,8 +3931,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-250",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-250",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -4023,8 +4023,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-253",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-253",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -4099,8 +4099,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-256",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-256",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -4159,8 +4159,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-259",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-259",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -4219,8 +4219,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-265",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-265",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -4303,8 +4303,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-271",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-271",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -4363,8 +4363,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-273",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-273",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -4631,8 +4631,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-276",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-276",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -4747,8 +4747,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-277",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-277",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -4887,8 +4887,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-292",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-292",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -5059,8 +5059,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-298",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-298",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -5143,8 +5143,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-304",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-304",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -5227,8 +5227,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-305",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-305",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -5279,8 +5279,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-309",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-309",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -5355,8 +5355,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-311",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-311",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -5399,8 +5399,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-312",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-312",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -5499,8 +5499,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-315",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-315",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -5559,8 +5559,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-317",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-317",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
@@ -5635,8 +5635,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-340",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-340",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -5711,8 +5711,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-349",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-349",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -5763,8 +5763,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-387",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-387",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -5887,8 +5887,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-406",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-406",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -5931,8 +5931,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-439",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-439",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -6087,8 +6087,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-440",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-440",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -6155,8 +6155,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-443",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-443",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -6199,8 +6199,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-444",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-444",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -6347,8 +6347,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-446",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-446",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -6527,8 +6527,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-448",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-448",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -6587,8 +6587,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-454",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-454",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -6695,8 +6695,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-464",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-464",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -6739,8 +6739,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-468",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-468",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -6783,8 +6783,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-509",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-509",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -6827,8 +6827,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-513",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-513",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -6887,8 +6887,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-558",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-558",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -6995,8 +6995,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-561",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-561",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -7087,8 +7087,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-610",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-610",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -7131,8 +7131,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-620",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-620",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -7447,8 +7447,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-623",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-623",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -7499,8 +7499,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-627",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-627",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -7583,8 +7583,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-636",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-636",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -7923,8 +7923,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-640",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-640",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -7991,8 +7991,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-657",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-657",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -8059,8 +8059,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-659",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-659",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -8103,8 +8103,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-665",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-665",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -8259,8 +8259,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-667",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-667",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -8303,8 +8303,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-668",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-668",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -8379,8 +8379,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-678",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-678",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -8439,8 +8439,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-688",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-688",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -8523,8 +8523,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-702",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-702",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -8575,8 +8575,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-720",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-720",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -8627,8 +8627,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-732",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-732",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -8751,8 +8751,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-739",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-739",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -8907,8 +8907,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-747",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-747",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -8975,8 +8975,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-758",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-758",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -9051,8 +9051,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-787",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-787",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
@@ -9159,8 +9159,8 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261220-799",
-        "detected_date": "20261220",
+        "site_id": "LKO-ENC-20261221-799",
+        "detected_date": "20261221",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
