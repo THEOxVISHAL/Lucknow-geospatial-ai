@@ -1,181 +1,181 @@
 {
-  "timestamp": "20261227_125413",
-  "acquisition_date": "20261223",
+  "timestamp": "20261228_155806",
+  "acquisition_date": "20261228",
   "cloud_cover_percent": 0.0,
   "area_km2": 419.4,
   "class_distribution": {
     "Dense Forest": {
-      "pixels": 566950,
-      "percent": 13.52
+      "pixels": 15389,
+      "percent": 0.37
     },
     "Urban": {
-      "pixels": 2372610,
-      "percent": 56.57
+      "pixels": 1359214,
+      "percent": 32.41
     },
     "Open Forest": {
-      "pixels": 4980,
-      "percent": 0.12
+      "pixels": 524,
+      "percent": 0.01
     },
     "Agriculture": {
-      "pixels": 302752,
-      "percent": 7.22
+      "pixels": 211594,
+      "percent": 5.04
     },
     "Water": {
-      "pixels": 886981,
-      "percent": 21.15
+      "pixels": 2589364,
+      "percent": 61.74
     },
     "Bare/Fallow": {
-      "pixels": 60031,
-      "percent": 1.43
+      "pixels": 18219,
+      "percent": 0.43
     }
   },
   "alerts": [
-    "WARNING: Forest cover 13.6% < 15%"
+    "WARNING: Forest cover 0.4% < 15%"
   ],
   "encroachments": {
-    "total_expansion_sites": 122,
-    "restricted_violations": 122,
-    "total_violation_area_sqm": 2409900,
+    "total_expansion_sites": 33,
+    "restricted_violations": 33,
+    "total_violation_area_sqm": 616800,
     "top_alerts": [
       {
-        "site_id": "LKO-ENC-20261227-102",
-        "detected_date": "20261227",
-        "is_restricted_violation": true,
-        "severity": "CRITICAL",
-        "zone_name": "Gomti River Protected Floodplain",
-        "zone_category": "River_Buffer",
-        "previous_landcover": "Agriculture",
-        "area_sqm": 216800,
-        "area_bigha": 85.69,
-        "latitude": 26.92925,
-        "longitude": 80.85585,
-        "maps_url": "https://www.google.com/maps?q=26.92925,80.85585"
-      },
-      {
-        "site_id": "LKO-ENC-20261227-103",
-        "detected_date": "20261227",
-        "is_restricted_violation": true,
-        "severity": "CRITICAL",
-        "zone_name": "Gomti River Protected Floodplain",
-        "zone_category": "River_Buffer",
-        "previous_landcover": "Agriculture",
-        "area_sqm": 216800,
-        "area_bigha": 85.69,
-        "latitude": 26.92925,
-        "longitude": 80.85585,
-        "maps_url": "https://www.google.com/maps?q=26.92925,80.85585"
-      },
-      {
-        "site_id": "LKO-ENC-20261227-701",
-        "detected_date": "20261227",
+        "site_id": "LKO-ENC-20261228-257",
+        "detected_date": "20261228",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
         "zone_category": "River_Buffer",
         "previous_landcover": "Water",
-        "area_sqm": 201800,
-        "area_bigha": 79.76,
-        "latitude": 26.80479,
-        "longitude": 81.02291,
-        "maps_url": "https://www.google.com/maps?q=26.80479,81.02291"
+        "area_sqm": 149600,
+        "area_bigha": 59.13,
+        "latitude": 26.86717,
+        "longitude": 80.9255,
+        "maps_url": "https://www.google.com/maps?q=26.86717,80.92550"
       },
       {
-        "site_id": "LKO-ENC-20261227-584",
-        "detected_date": "20261227",
+        "site_id": "LKO-ENC-20261228-047",
+        "detected_date": "20261228",
+        "is_restricted_violation": true,
+        "severity": "CRITICAL",
+        "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
+        "zone_category": "Forest_Reserve",
+        "previous_landcover": "Bare / Fallow",
+        "area_sqm": 105100,
+        "area_bigha": 41.54,
+        "latitude": 26.93633,
+        "longitude": 80.99019,
+        "maps_url": "https://www.google.com/maps?q=26.93633,80.99019"
+      },
+      {
+        "site_id": "LKO-ENC-20261228-057",
+        "detected_date": "20261228",
+        "is_restricted_violation": true,
+        "severity": "CRITICAL",
+        "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
+        "zone_category": "Forest_Reserve",
+        "previous_landcover": "Agriculture",
+        "area_sqm": 64600,
+        "area_bigha": 25.53,
+        "latitude": 26.93218,
+        "longitude": 80.98457,
+        "maps_url": "https://www.google.com/maps?q=26.93218,80.98457"
+      },
+      {
+        "site_id": "LKO-ENC-20261228-220",
+        "detected_date": "20261228",
+        "is_restricted_violation": true,
+        "severity": "CRITICAL",
+        "zone_name": "Gomti River Protected Floodplain",
+        "zone_category": "River_Buffer",
+        "previous_landcover": "Water",
+        "area_sqm": 48000,
+        "area_bigha": 18.97,
+        "latitude": 26.87408,
+        "longitude": 80.91398,
+        "maps_url": "https://www.google.com/maps?q=26.87408,80.91398"
+      },
+      {
+        "site_id": "LKO-ENC-20261228-233",
+        "detected_date": "20261228",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Gomti River Protected Floodplain",
         "zone_category": "River_Buffer",
         "previous_landcover": "Bare / Fallow",
-        "area_sqm": 156900,
-        "area_bigha": 62.02,
-        "latitude": 26.82453,
-        "longitude": 81.00162,
-        "maps_url": "https://www.google.com/maps?q=26.82453,81.00162"
+        "area_sqm": 25100,
+        "area_bigha": 9.92,
+        "latitude": 26.86891,
+        "longitude": 80.92973,
+        "maps_url": "https://www.google.com/maps?q=26.86891,80.92973"
       },
       {
-        "site_id": "LKO-ENC-20261227-798",
-        "detected_date": "20261227",
+        "site_id": "LKO-ENC-20261228-097",
+        "detected_date": "20261228",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
-        "zone_name": "Gomti River Protected Floodplain",
-        "zone_category": "River_Buffer",
+        "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
+        "zone_category": "Forest_Reserve",
         "previous_landcover": "Agriculture",
-        "area_sqm": 155700,
-        "area_bigha": 61.54,
-        "latitude": 26.78846,
-        "longitude": 81.04307,
-        "maps_url": "https://www.google.com/maps?q=26.78846,81.04307"
+        "area_sqm": 24700,
+        "area_bigha": 9.76,
+        "latitude": 26.91552,
+        "longitude": 80.97345,
+        "maps_url": "https://www.google.com/maps?q=26.91552,80.97345"
       },
       {
-        "site_id": "LKO-ENC-20261227-439",
-        "detected_date": "20261227",
+        "site_id": "LKO-ENC-20261228-040",
+        "detected_date": "20261228",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
-        "zone_name": "Gomti River Protected Floodplain",
-        "zone_category": "River_Buffer",
+        "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
+        "zone_category": "Forest_Reserve",
+        "previous_landcover": "Agriculture",
+        "area_sqm": 22300,
+        "area_bigha": 8.81,
+        "latitude": 26.94008,
+        "longitude": 80.98986,
+        "maps_url": "https://www.google.com/maps?q=26.94008,80.98986"
+      },
+      {
+        "site_id": "LKO-ENC-20261228-076",
+        "detected_date": "20261228",
+        "is_restricted_violation": true,
+        "severity": "CRITICAL",
+        "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
+        "zone_category": "Forest_Reserve",
+        "previous_landcover": "Water",
+        "area_sqm": 21300,
+        "area_bigha": 8.42,
+        "latitude": 26.92563,
+        "longitude": 80.98165,
+        "maps_url": "https://www.google.com/maps?q=26.92563,80.98165"
+      },
+      {
+        "site_id": "LKO-ENC-20261228-094",
+        "detected_date": "20261228",
+        "is_restricted_violation": true,
+        "severity": "CRITICAL",
+        "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
+        "zone_category": "Forest_Reserve",
         "previous_landcover": "Bare / Fallow",
-        "area_sqm": 151400,
-        "area_bigha": 59.84,
-        "latitude": 26.86466,
-        "longitude": 80.94261,
-        "maps_url": "https://www.google.com/maps?q=26.86466,80.94261"
+        "area_sqm": 19800,
+        "area_bigha": 7.83,
+        "latitude": 26.9172,
+        "longitude": 80.97797,
+        "maps_url": "https://www.google.com/maps?q=26.91720,80.97797"
       },
       {
-        "site_id": "LKO-ENC-20261227-128",
-        "detected_date": "20261227",
+        "site_id": "LKO-ENC-20261228-095",
+        "detected_date": "20261228",
         "is_restricted_violation": true,
         "severity": "CRITICAL",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
         "zone_category": "Forest_Reserve",
         "previous_landcover": "Agriculture",
-        "area_sqm": 79900,
-        "area_bigha": 31.58,
-        "latitude": 26.9227,
-        "longitude": 81.01224,
-        "maps_url": "https://www.google.com/maps?q=26.92270,81.01224"
-      },
-      {
-        "site_id": "LKO-ENC-20261227-175",
-        "detected_date": "20261227",
-        "is_restricted_violation": true,
-        "severity": "CRITICAL",
-        "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
-        "zone_category": "Forest_Reserve",
-        "previous_landcover": "Agriculture",
-        "area_sqm": 71500,
-        "area_bigha": 28.26,
-        "latitude": 26.91353,
-        "longitude": 81.00632,
-        "maps_url": "https://www.google.com/maps?q=26.91353,81.00632"
-      },
-      {
-        "site_id": "LKO-ENC-20261227-090",
-        "detected_date": "20261227",
-        "is_restricted_violation": true,
-        "severity": "CRITICAL",
-        "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
-        "zone_category": "Forest_Reserve",
-        "previous_landcover": "Agriculture",
-        "area_sqm": 62500,
-        "area_bigha": 24.7,
-        "latitude": 26.93221,
-        "longitude": 80.98458,
-        "maps_url": "https://www.google.com/maps?q=26.93221,80.98458"
-      },
-      {
-        "site_id": "LKO-ENC-20261227-158",
-        "detected_date": "20261227",
-        "is_restricted_violation": true,
-        "severity": "CRITICAL",
-        "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
-        "zone_category": "Forest_Reserve",
-        "previous_landcover": "Agriculture",
-        "area_sqm": 61600,
-        "area_bigha": 24.35,
-        "latitude": 26.91739,
-        "longitude": 81.00566,
-        "maps_url": "https://www.google.com/maps?q=26.91739,81.00566"
+        "area_sqm": 15400,
+        "area_bigha": 6.09,
+        "latitude": 26.91604,
+        "longitude": 80.97644,
+        "maps_url": "https://www.google.com/maps?q=26.91604,80.97644"
       }
     ]
   }
